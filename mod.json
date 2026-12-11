@@ -1,0 +1,15 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091", "android": "2.2091", "ios": "2.2091" },
+  "id": "duoteam.duo-rooms",
+  "name": "Duo Rooms",
+  "version": "v1.0.0",
+  "developer": "DuoTeam",
+  "description": "Play two-player levels together from two devices.",
+  "settings": {
+    "enabled": { "type": "bool", "name": "Enabled", "default": true },
+    "server-ip": { "type": "string", "name": "Server IP (numbers)", "default": "192.168.1.10" },
+    "port": { "type": "int", "name": "Port", "default": 5555 },
+    "room": { "type": "string", "name": "Room name", "default": "room1" }
+  }
+}
