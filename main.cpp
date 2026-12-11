@@ -25,9 +25,9 @@ class $modify(DuoPlayLayer, PlayLayer) {
         if (m_fields->label) m_fields->label->setString(text);
     }
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
-        auto mod = Mod::get();
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
+      auto mod = Mod::get();
         if (!mod->getSettingValue<bool>("enabled")) return true;
         if (!m_levelSettings || !m_levelSettings->m_twoPlayerMode) return true;
 
